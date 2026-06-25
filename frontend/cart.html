@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart - Simple Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Simple Store</h1>
+      <p>Review your cart and place an order.</p>
+    </div>
+    <nav>
+      <a href="admin.html" class="nav-link">Admin</a>
+      <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Your Shopping Cart</h2>
+      <div id="cart-list" class="cart-list"></div>
+      <div id="cart-summary" class="cart-summary"></div>
+    </section>
+
+    <section class="checkout-section">
+      <h3>Checkout</h3>
+      <form id="checkout-form" class="checkout-form">
+        <label>
+          Name
+          <input type="text" id="customer-name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" id="customer-email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Address
+          <textarea id="customer-address" placeholder="Shipping address" required></textarea>
+        </label>
+        <label>
+          Payment method
+          <select id="payment-method" required>
+            <option value="">Choose a payment method</option>
+          </select>
+        </label>
+        <button type="submit" class="button button-primary">Place Order</button>
+      </form>
+      <div id="order-result" class="order-result"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with Express and vanilla JavaScript.</p>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="cart.js"></script>
+</body>
+</html>

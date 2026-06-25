@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details - Simple Store</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Simple Store</h1>
+      <p>Product details and cart checkout.</p>
+    </div>
+    <nav>
+      <a href="admin.html" class="nav-link">Admin</a>
+      <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="product-detail" class="product-detail"></section>
+  </main>
+
+  <footer>
+    <p>Built with Express and vanilla JavaScript.</p>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>
